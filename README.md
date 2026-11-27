@@ -1,8 +1,8 @@
 # Algoritmos e IA
 
-Entregas de la asignatura **Algoritmos e IA**. Cada carpeta contiene el código en R, las figuras y un README con la interpretación de los resultados.
+Prácticas de la asignatura **Algoritmos e IA**. Cada carpeta contiene el código en R, las figuras y un README con la interpretación de los resultados.
 
-## Entregas
+## Prácticas
 
 | Nº | Tema | Carpeta |
 |----|------|---------|
